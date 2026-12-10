@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Pablo Vismara · Desarrollador Web Junior</title>
+<meta name="description" content="Portfolio de Juan Pablo Vismara, desarrollador web junior de Mar del Plata. HTML, CSS, JavaScript, React, Angular y Python.">
+<meta property="og:title" content="Juan Pablo Vismara · Desarrollador Web Junior">
+<meta property="og:description" content="Proyectos en JavaScript, React y Python. Liderazgo de equipos + código.">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' font-family='monospace' font-weight='700' fill='%23ffb454'%3EJV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="progress" id="progress"></div>
+
+<header class="nav">
+  <a href="#inicio" class="logo">JV<span>.</span></a>
+  <nav>
+    <a href="#skills">Skills</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#contacto" class="cta-link">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <p class="eyebrow reveal">Hola, soy</p>
+    <h1 class="reveal">Juan Pablo <em>Vismara</em></h1>
+    <p class="role reveal"><span id="typed"></span><i class="caret"></i></p>
+    <p class="lead reveal">Desarrollador web junior de Mar del Plata. Vengo de <strong>15 años en la industria</strong>, liderando equipos y mejorando procesos: ahora llevo esa mentalidad al código.</p>
+    <div class="hero-actions reveal">
+      <a class="btn primary" href="#proyectos">Ver proyectos</a>
+      <a class="btn ghost" href="#contacto">Hablemos</a>
+    </div>
+    <ul class="stats reveal">
+      <li><b data-count="15">0</b><span>años de experiencia laboral</span></li>
+      <li><b data-count="3">0</b><span>proyectos propios</span></li>
+      <li><b data-count="6">0</b><span>tecnologías en el stack</span></li>
+    </ul>
+    <a href="#skills" class="scroll-hint" aria-label="Bajar">↓</a>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2 class="section-title reveal"><span>01</span> Skills</h2>
+    <div class="skills-grid">
+      <article class="skill reveal" data-level="85"><header><h3>HTML5</h3><em>Semántico</em></header><div class="bar"><i></i></div><small>Estructura accesible y SEO básico.</small></article>
+      <article class="skill reveal" data-level="80"><header><h3>CSS3</h3><em>Responsive</em></header><div class="bar"><i></i></div><small>Flexbox, Grid, animaciones.</small></article>
+      <article class="skill reveal" data-level="75"><header><h3>JavaScript</h3><em>ES6+</em></header><div class="bar"><i></i></div><small>DOM, módulos, APIs del navegador.</small></article>
+      <article class="skill reveal" data-level="65"><header><h3>React</h3><em>Hooks</em></header><div class="bar"><i></i></div><small>Componentes, estado, efectos.</small></article>
+      <article class="skill reveal" data-level="55"><header><h3>Angular</h3><em>Base</em></header><div class="bar"><i></i></div><small>Componentes y servicios.</small></article>
+      <article class="skill reveal" data-level="60"><header><h3>Python</h3><em>Básico / Intermedio</em></header><div class="bar"><i></i></div><small>Scripts, análisis de datos, tests.</small></article>
+    </div>
+    <div class="chips reveal">
+      <span>QA Testing</span><span>Trabajo en equipo</span><span>Liderazgo</span><span>Aprendizaje rápido</span><span>Orientación a resultados</span><span>Mejora de procesos</span>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos">
+    <h2 class="section-title reveal"><span>02</span> Proyectos</h2>
+    <p class="section-sub reveal">Tres proyectos originales, uno por tecnología. Todos corren directo en el navegador.</p>
+    <div class="projects">
+
+      <article class="project reveal tilt">
+        <div class="thumb t-js" aria-hidden="true">
+          <div class="mini-seq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="p-body">
+          <span class="tag">JavaScript</span>
+          <h3>Ritmos · Secuenciador de batería</h3>
+          <p>Secuenciador de 16 pasos con sonidos de batería sintetizados en tiempo real con la Web Audio API. Sin librerías ni archivos de audio.</p>
+          <ul class="tech"><li>JavaScript</li><li>Web Audio API</li><li>CSS Grid</li></ul>
+          <a class="btn small" href="projects/js-ritmos/index.html">Abrir demo →</a>
+        </div>
+      </article>
+
+      <article class="project reveal tilt">
+        <div class="thumb t-react" aria-hidden="true">
+          <div class="mini-shift"><b>M</b><b>T</b><b>N</b><b>M</b><b>T</b><b>N</b><b>M</b><b>T</b><b>N</b><b>M</b><b>T</b><b>N</b></div>
+        </div>
+        <div class="p-body">
+          <span class="tag">React</span>
+          <h3>Turnos · Planificador rotativo</h3>
+          <p>Armá la grilla semanal de turnos mañana/tarde/noche para un equipo, detectá descansos insuficientes y cobertura faltante. Nace de mi experiencia como supervisor.</p>
+          <ul class="tech"><li>React 18</li><li>Hooks</li><li>localStorage</li></ul>
+          <a class="btn small" href="projects/react-turnos/index.html">Abrir demo →</a>
+        </div>
+      </article>
+
+      <article class="project reveal tilt">
+        <div class="thumb t-py" aria-hidden="true">
+          <svg viewBox="0 0 200 80" class="mini-chart"><polyline points="0,40 20,36 40,44 60,38 80,42 100,30 120,46 140,34 160,10 180,40 200,38"/><line x1="0" x2="200" y1="14" y2="14"/><line x1="0" x2="200" y1="66" y2="66"/></svg>
+        </div>
+        <div class="p-body">
+          <span class="tag">Python</span>
+          <h3>SPC · Control estadístico de procesos</h3>
+          <p>Módulo Python que calcula cartas de control y detecta señales fuera de control (reglas de Western Electric). Corre en el navegador con Pyodide, con tests incluidos.</p>
+          <ul class="tech"><li>Python 3</li><li>Pyodide</li><li>unittest</li></ul>
+          <a class="btn small" href="projects/python-spc/index.html">Abrir demo →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section id="experiencia">
+    <h2 class="section-title reveal"><span>03</span> Experiencia y formación</h2>
+    <div class="cols">
+      <div>
+        <h3 class="col-title reveal">Trayectoria</h3>
+        <ol class="timeline">
+          <li class="reveal"><time>2023 – Actualidad</time><h4>Encargado / Supervisor · Fabenmar</h4><p>Coordinación de equipos de trabajo y optimización de procesos productivos.</p></li>
+          <li class="reveal"><time>2018 – 2022</time><h4>Maquinista · Embalajes Marplatense</h4></li>
+          <li class="reveal"><time>2015 – 2018</time><h4>Facturación y Depósito · Torres y Liva</h4></li>
+          <li class="reveal"><time>2008 – 2015</time><h4>Operario Maquinista · Fabenmar</h4></li>
+        </ol>
+      </div>
+      <div>
+        <h3 class="col-title reveal">Formación</h3>
+        <ol class="timeline">
+          <li class="reveal"><h4>Tecnicatura en Programación</h4><p>Teclab</p></li>
+          <li class="reveal"><h4>Desarrollo Web / QA Testing</h4><p>UTN</p></li>
+          <li class="reveal"><h4>Full Stack Developer</h4><p>Hilet</p></li>
+          <li class="reveal"><h4>Secundario completo</h4><p>Educentro</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contact">
+    <h2 class="section-title reveal"><span>04</span> Contacto</h2>
+    <p class="big reveal">¿Buscás sumar un dev junior con <em>cabeza de equipo</em>? Escribime.</p>
+    <div class="contact-links reveal">
+      <a class="btn primary" id="mail" href="mailto:juanvismara88@gmail.com">juanvismara88@gmail.com</a>
+      <a class="btn ghost" id="wsp" href="https://wa.me/5492235947730" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn ghost" id="gh" href="#" target="_blank" rel="noopener" hidden>GitHub</a>
+      <a class="btn ghost" id="li" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
+      <a class="btn ghost" id="cv" href="CV_Juan_Pablo_Vismara.pdf" download>Descargar CV</a>
+    </div>
+    <p class="loc reveal">📍 Mar del Plata, Buenos Aires, Argentina</p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Juan Pablo Vismara · Hecho a mano con HTML, CSS y JavaScript</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

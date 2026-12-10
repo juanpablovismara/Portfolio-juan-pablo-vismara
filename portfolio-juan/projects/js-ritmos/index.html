@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ritmos · Secuenciador de batería (JavaScript)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="back" href="../../index.html#proyectos">← Volver al portfolio</a>
+<main class="app">
+  <h1>Ritmos</h1>
+  <p class="sub">Secuenciador de 16 pasos. Todos los sonidos se sintetizan en tiempo real con la Web Audio API: no hay archivos de audio.</p>
+
+  <div class="controls">
+    <button id="play" class="play">▶ Reproducir</button>
+    <label>BPM <input id="bpm" type="range" min="60" max="200" value="110"><output id="bpmOut">110</output></label>
+    <label>Swing <input id="swing" type="range" min="0" max="60" value="0"><output id="swingOut">0%</output></label>
+    <label>Volumen <input id="vol" type="range" min="0" max="100" value="70"></label>
+  </div>
+
+  <div class="presets">
+    <span>Patrones:</span>
+    <button data-preset="rock">Rock</button>
+    <button data-preset="house">House</button>
+    <button data-preset="hiphop">Hip-Hop</button>
+    <button data-preset="cumbia">Cumbia</button>
+    <button data-preset="clear" class="danger">Limpiar</button>
+    <button id="random">🎲 Aleatorio</button>
+  </div>
+
+  <div id="grid" class="grid" role="grid" aria-label="Secuenciador"></div>
+  <p class="hint">Tip: clic en un paso para activarlo · barra espaciadora = play/stop · podés compartir tu patrón con el botón de abajo.</p>
+  <button id="share" class="ghost">🔗 Copiar link de mi patrón</button>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

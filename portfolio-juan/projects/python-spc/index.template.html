@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPC · Control estadístico de procesos (Python)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="back" href="../../index.html#proyectos">← Volver al portfolio</a>
+<main class="app">
+  <h1>SPC</h1>
+  <p class="sub">Python real corriendo en tu navegador (Pyodide). Pegá mediciones de un proceso y el módulo <code>spc.py</code> calcula los límites de control y detecta señales con las reglas de Western Electric.</p>
+
+  <div class="status" id="status">Cargando Python…</div>
+
+  <div class="layout">
+    <section class="panel">
+      <label for="data">Mediciones (separadas por espacio, coma o salto de línea · decimal con punto)</label>
+      <textarea id="data" rows="8" spellcheck="false"></textarea>
+      <div class="samples">
+        <span>Ejemplos:</span>
+        <button data-sample="stable">Estable</button>
+        <button data-sample="spike">Con pico</button>
+        <button data-sample="drift">Con deriva</button>
+      </div>
+      <div class="specs">
+        <label>Límite inferior (LSL)<input id="lsl" inputmode="decimal" placeholder="opcional"></label>
+        <label>Límite superior (USL)<input id="usl" inputmode="decimal" placeholder="opcional"></label>
+      </div>
+      <button id="run" class="primary" disabled>Analizar proceso</button>
+    </section>
+
+    <section class="panel">
+      <div id="verdict" class="verdict hidden"></div>
+      <canvas id="chart" width="720" height="340" aria-label="Carta de control"></canvas>
+      <dl id="kpis" class="kpis"></dl>
+      <ul id="signals" class="signals"></ul>
+    </section>
+  </div>
+
+  <details class="code">
+    <summary>Ver el código Python (spc.py)</summary>
+    <pre id="codeview"></pre>
+  </details>
+</main>
+
+<script type="text/plain" id="spc-src">
+/*SPC_PY_START*/
+/*SPC_PY_END*/
+</script>
+<script src="app.js"></script>
+</body>
+</html>

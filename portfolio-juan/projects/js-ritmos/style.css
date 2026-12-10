@@ -1,0 +1,28 @@
+:root{--bg:#0b0d12;--card:#151925;--line:#232838;--text:#e8eaf0;--muted:#8b93a7;--amber:#ffb454;--teal:#4de1c1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at 20% 0%,#1c1608,#0b0d12 55%);color:var(--text);font-family:'Space Grotesk',system-ui,sans-serif;min-height:100vh;padding:20px}
+.back{display:inline-block;color:var(--muted);text-decoration:none;margin-bottom:20px;font-size:.95rem}
+.back:hover{color:var(--amber)}
+.app{max-width:980px;margin:0 auto}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:-.04em;background:linear-gradient(100deg,var(--amber),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.sub{color:var(--muted);margin:6px 0 26px;max-width:640px}
+.controls{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;margin-bottom:18px}
+.controls label{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.9rem}
+.controls output{font-family:ui-monospace,monospace;color:var(--text);min-width:3ch}
+input[type=range]{accent-color:var(--amber);width:130px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 16px;border-radius:8px;transition:all .2s}
+button:hover{border-color:var(--teal)}
+.play{background:var(--amber);color:#1a1200;border-color:var(--amber);font-weight:700;padding:11px 24px}
+.play.on{background:#ff6b6b;border-color:#ff6b6b;color:#200}
+.presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px;color:var(--muted);font-size:.9rem}
+.presets .danger:hover{border-color:#ff6b6b}
+.ghost{margin-top:14px}
+.grid{display:grid;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;overflow-x:auto}
+.row{display:grid;grid-template-columns:78px repeat(16,minmax(26px,1fr));gap:6px;align-items:center;min-width:620px}
+.row .name{font-family:ui-monospace,monospace;font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.step{aspect-ratio:1;border-radius:7px;border:1px solid var(--line);background:#0f1219;cursor:pointer;transition:transform .1s,background .15s,box-shadow .15s;padding:0}
+.step:nth-child(4n+2){background:#131826}
+.step.on{background:var(--c);border-color:var(--c);box-shadow:0 0 14px -2px var(--c)}
+.step.now{outline:2px solid #fff;outline-offset:1px;transform:scale(1.12)}
+.hint{color:var(--muted);font-size:.85rem;margin-top:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
